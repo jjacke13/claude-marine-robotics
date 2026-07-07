@@ -35,6 +35,13 @@ A design team mirroring the Sense-Think-Act architecture:
 - `autonomy-software-engineer` — THINK
 - `controls-engineer` — ACT
 
+### `docs/` — how to run the tools, and where they're going
+- **`MATLAB-Claude-Agent-Setup.md`** — reproducible guide to connect Claude Code to a **live MATLAB/Simulink session** over MCP (the bridge that makes the Simulink skills usable). One-shot checklist, verified versions, Windows/macOS/Linux.
+- **`Custom-Tooling-Backlog.md`** — the roadmap: the ranked marine-autonomy tools still worth building (MOOS-IvP, COLREGs, NMEA, ASV guidance, …) — the ecosystem gaps this project set out to fill.
+- **`Agent-Skills-for-Marine-Robotics.md`** — a researched catalog of existing Claude skills / MCP servers for an ASV build, and where the gaps are.
+- **`Modeling-Best-Practices.md`** — the source heuristics that were distilled into `simulink-modeling-best-practices`.
+- **`Hardware.md`** — the boat (converted Pro Boat Horizon Harbor 30" tug) + conversion BOM + the hardware-specific integration lessons.
+
 ## Install
 
 Drop into your Claude Code config:
