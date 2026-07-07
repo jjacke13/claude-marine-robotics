@@ -55,4 +55,4 @@ Skills load on demand by their `description`; agents appear via `/agents` and th
 The full story — the field debugging, the six lessons on building agent toolchains, the MATLAB+Claude MCP setup guide, and the hardware BOM — lives in the case-study writeup (Triton Labs vault). These skills are the distilled, reusable core.
 
 ---
-*MIT 2.017J · spring 2026 · built with Claude Code + a live MATLAB/Simulink session over MCP.*
+*MIT 2.017J · June 2026 · built with Claude Code + a live MATLAB/Simulink session over MCP.*
